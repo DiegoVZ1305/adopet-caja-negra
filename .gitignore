@@ -5,3 +5,4 @@ __pycache__/
 reportes/
 adopet-app/
 test-results/
+evidencia/**/reporte.html
